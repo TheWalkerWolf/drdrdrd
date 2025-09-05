@@ -1,0 +1,16 @@
+{
+  "bind_host": "0.0.0.0",
+  "bind_port": 8443,
+  "certfile": "certs/server.crt",
+  "keyfile": "certs/server.key",
+  "cafile": "certs/ca.crt",
+  "require_client_cert": false,
+  "min_tls_version": "TLSv1_2",
+  "log_file": "logs/server.log",
+  "log_level": "INFO",
+  "users": {
+    "admin": "admin_password"
+  }
+}
+
+

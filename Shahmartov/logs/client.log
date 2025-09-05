@@ -1,0 +1,4 @@
+2025-09-05 14:43:39 | INFO | client | SOCKS5 proxy listening on 127.0.0.1:1080
+2025-09-05 14:43:39 | INFO | client | Tunneling to server at 127.0.0.1:1194
+2025-09-05 15:15:22 | INFO | client | SOCKS5 proxy listening on 127.0.0.1:1081
+2025-09-05 15:15:22 | INFO | client | Tunneling to server at 127.0.0.1:8443

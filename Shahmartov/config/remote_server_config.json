@@ -1,0 +1,13 @@
+{
+  "server_host": "YOUR_AMERICAN_SERVER_IP",
+  "server_port": 8443,
+  "socks_bind_host": "127.0.0.1",
+  "socks_bind_port": 1081,
+  "cafile": "certs/ca.crt",
+  "check_hostname": false,
+  "min_tls_version": "TLSv1_2",
+  "username": "admin",
+  "password": "admin_password",
+  "log_file": "logs/client.log",
+  "log_level": "INFO"
+}
